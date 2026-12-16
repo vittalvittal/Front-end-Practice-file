@@ -1,0 +1,14 @@
+body{
+    background-color: skyblue;
+}
+p{
+    color: rgb(20, 233, 20);
+
+}
+h1{
+    font-weight: bold;
+    color: orange;
+    text-align: center;
+    text-decoration: underline;
+}
+
