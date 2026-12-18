@@ -1,0 +1,23 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.card{
+    width: 240px;
+    height: 400px;
+    background-color: red,purple;
+    margin: 50px auto;
+    padding: 20px;
+    border: 20px;
+    border-top: 80px solid orange;
+    border-radius: 20px;
+    box-shadow: 3px 3px 10px gray;
+
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px solid gray;
+    border: 3px;
+    margin: 30px;
+}

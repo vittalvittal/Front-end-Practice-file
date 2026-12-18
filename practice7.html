@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+    margin: 0;
+    background-color: lightblue;
+
+}
+header{
+    text-align: center;
+    background-color: lightgreen;
+    padding: 20px;
+    color: white;
+}
+header p{
+    color: black;
+}
+nav{
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+}
+nav a{
+    color: rgb(217, 214, 220);
+    text-decoration: none;
+    margin: 10px;
+}
+.main{
+display: grid;
+grid-template-columns: 1fr ;
+gap: 20px;
+margin: 10px;
+}
+.section{
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 30px;
+}
+img{
+    padding: 20px;
+    box-shadow: 10px 10px 7px;
+    border-radius: 50px;
+}
+.section h3{
+font-style: italic;
+font-size: 25px;
+
+}
+.section p{
+    text-align: center;
+}
+footer{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+@media(min-width:600px){
+    .main{
+        grid-template-columns: 1fr 1fr ;
+    }
+}
+@media(min-width:900px){
+    .main{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to responsive Web design</h1>
+    <p>We have completed responsive webdesign for Mobile ,table And desktop</p>
+     </header>
+    <nav>
+<a href="">Home</a>
+<a href="">About</a>
+<a href="">Contact</a>
+<a href="">Services</a>
+    </nav>
+    <main>
+        <div class="main">
+            <div class="section">
+                <img src="https://picsum.photos/id/237/200/300" >
+                <h3>Dog</h3>
+                <p>Dog ig very cute🐩🐶🦴🐕🐕‍🦺</p>
+            </div>
+             <div class="section">
+            <img src="https://picsum.photos/seed/picsum/200/300" >
+            <h3>Forest</h3>
+            <p>This place located in india</p>
+        </div>
+        <div class="section">
+            <img src="https://picsum.photos/200/300?grayscale" alt="">
+            <h3>Animal</h3>
+            <p>You can see this animal in bannerugatta forest</p>
+
+        </div>
+
+        </div>
+       
+    </main>
+    <footer>
+        <p>@copy right college student made this project .Address KLE campus 1st year 2nd semester BCA B section students</p>
+    </footer>
+    
+</body>
+</html>
