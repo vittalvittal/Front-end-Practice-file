@@ -15,7 +15,7 @@ Number =12
 console.log(Number)
 var digit=1
 console.log(digit)
-const studentname=vittal
+const studentname="vittal"
 console.log(studentname)
 let place="mahalingpur"
 console.log(121)
